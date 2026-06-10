@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  frontend-user:
+    build:
+      context: ./frontend-user
+      dockerfile: Dockerfile
+    container_name: lianliankan-game
+    ports:
+      - "8081:8080"
+    restart: unless-stopped
+    environment:
+      - DISPLAY=:99
